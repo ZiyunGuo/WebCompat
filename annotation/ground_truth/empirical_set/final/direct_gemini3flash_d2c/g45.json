@@ -1,0 +1,203 @@
+{
+  "page_id": "g45",
+  "source": "Design2Code-HARD",
+  "generator": "Direct-Gemini3Flash",
+  "data_availability": {
+    "html": true,
+    "Ref": true,
+    "Screenshot": true,
+    "Validity": true
+  },
+  "annotation": {
+    "reference_device": "win_chrome",
+    "has_issue": false,
+    "incompatibility_type": null,
+    "environments": {
+      "iphone13_chrome": {
+        "device": "iphone13",
+        "browser": "chrome",
+        "issue_category": null,
+        "issues": {
+          "A-Page-Level": {
+            "A1-Scaling_Incompatibility": {
+              "A1.1-Viewport_Shrink-to-Fit": 0,
+              "A1.2-Initial_Scale_Mismatch": 0,
+              "A1.3-WhiteSpace_Anomaly": 0
+            },
+            "A2-Responsive_Layout_Failure": {
+              "A2.1-Overflow": 0,
+              "A2.2-Overlap": 0
+            }
+          },
+          "B-Element": {
+            "B1-Image Size Distortion": 0,
+            "B2-Visibility Failure": 0,
+            "B3-Appearance Deviation": 0
+          }
+        }
+      },
+      "iphone13_safari": {
+        "device": "iphone13",
+        "browser": "safari",
+        "issue_category": null,
+        "issues": {
+          "A-Page-Level": {
+            "A1-Scaling_Incompatibility": {
+              "A1.1-Viewport_Shrink-to-Fit": 0,
+              "A1.2-Initial_Scale_Mismatch": 0,
+              "A1.3-WhiteSpace_Anomaly": 0
+            },
+            "A2-Responsive_Layout_Failure": {
+              "A2.1-Overflow": 0,
+              "A2.2-Overlap": 0
+            }
+          },
+          "B-Element": {
+            "B1-Image Size Distortion": 0,
+            "B2-Visibility Failure": 0,
+            "B3-Appearance Deviation": 0
+          }
+        }
+      },
+      "mac_chrome": {
+        "device": "mac",
+        "browser": "chrome",
+        "issue_category": null,
+        "issues": {
+          "A-Page-Level": {
+            "A1-Scaling_Incompatibility": {
+              "A1.1-Viewport_Shrink-to-Fit": 0,
+              "A1.2-Initial_Scale_Mismatch": 0,
+              "A1.3-WhiteSpace_Anomaly": 0
+            },
+            "A2-Responsive_Layout_Failure": {
+              "A2.1-Overflow": 0,
+              "A2.2-Overlap": 0
+            }
+          },
+          "B-Element": {
+            "B1-Image Size Distortion": 0,
+            "B2-Visibility Failure": 0,
+            "B3-Appearance Deviation": 0
+          }
+        }
+      },
+      "mac_firefox": {
+        "device": "mac",
+        "browser": "firefox",
+        "issue_category": null,
+        "issues": {
+          "A-Page-Level": {
+            "A1-Scaling_Incompatibility": {
+              "A1.1-Viewport_Shrink-to-Fit": 0,
+              "A1.2-Initial_Scale_Mismatch": 0,
+              "A1.3-WhiteSpace_Anomaly": 0
+            },
+            "A2-Responsive_Layout_Failure": {
+              "A2.1-Overflow": 0,
+              "A2.2-Overlap": 0
+            }
+          },
+          "B-Element": {
+            "B1-Image Size Distortion": 0,
+            "B2-Visibility Failure": 0,
+            "B3-Appearance Deviation": 0
+          }
+        }
+      },
+      "mac_safari": {
+        "device": "mac",
+        "browser": "safari",
+        "issue_category": null,
+        "issues": {
+          "A-Page-Level": {
+            "A1-Scaling_Incompatibility": {
+              "A1.1-Viewport_Shrink-to-Fit": 0,
+              "A1.2-Initial_Scale_Mismatch": 0,
+              "A1.3-WhiteSpace_Anomaly": 0
+            },
+            "A2-Responsive_Layout_Failure": {
+              "A2.1-Overflow": 0,
+              "A2.2-Overlap": 0
+            }
+          },
+          "B-Element": {
+            "B1-Image Size Distortion": 0,
+            "B2-Visibility Failure": 0,
+            "B3-Appearance Deviation": 0
+          }
+        }
+      },
+      "pixel7_chrome": {
+        "device": "pixel7",
+        "browser": "chrome",
+        "issue_category": null,
+        "issues": {
+          "A-Page-Level": {
+            "A1-Scaling_Incompatibility": {
+              "A1.1-Viewport_Shrink-to-Fit": 0,
+              "A1.2-Initial_Scale_Mismatch": 0,
+              "A1.3-WhiteSpace_Anomaly": 0
+            },
+            "A2-Responsive_Layout_Failure": {
+              "A2.1-Overflow": 0,
+              "A2.2-Overlap": 0
+            }
+          },
+          "B-Element": {
+            "B1-Image Size Distortion": 0,
+            "B2-Visibility Failure": 0,
+            "B3-Appearance Deviation": 0
+          }
+        }
+      },
+      "win_edge": {
+        "device": "windows",
+        "browser": "edge",
+        "issue_category": null,
+        "issues": {
+          "A-Page-Level": {
+            "A1-Scaling_Incompatibility": {
+              "A1.1-Viewport_Shrink-to-Fit": 0,
+              "A1.2-Initial_Scale_Mismatch": 0,
+              "A1.3-WhiteSpace_Anomaly": 0
+            },
+            "A2-Responsive_Layout_Failure": {
+              "A2.1-Overflow": 0,
+              "A2.2-Overlap": 0
+            }
+          },
+          "B-Element": {
+            "B1-Image Size Distortion": 0,
+            "B2-Visibility Failure": 0,
+            "B3-Appearance Deviation": 0
+          }
+        }
+      },
+      "win_firefox": {
+        "device": "windows",
+        "browser": "firefox",
+        "issue_category": null,
+        "issues": {
+          "A-Page-Level": {
+            "A1-Scaling_Incompatibility": {
+              "A1.1-Viewport_Shrink-to-Fit": 0,
+              "A1.2-Initial_Scale_Mismatch": 0,
+              "A1.3-WhiteSpace_Anomaly": 0
+            },
+            "A2-Responsive_Layout_Failure": {
+              "A2.1-Overflow": 0,
+              "A2.2-Overlap": 0
+            }
+          },
+          "B-Element": {
+            "B1-Image Size Distortion": 0,
+            "B2-Visibility Failure": 0,
+            "B3-Appearance Deviation": 0
+          }
+        }
+      }
+    },
+    "root_cause": ""
+  }
+}

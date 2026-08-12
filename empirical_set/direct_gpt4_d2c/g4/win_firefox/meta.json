@@ -1,0 +1,12 @@
+{
+  "url": "http://localhost:8000/direct_gpt4_d2c_hard/g4.html",
+  "title": "Webpage Prototype",
+  "viewport": {
+    "devicePixelRatio": 1,
+    "height": 706,
+    "width": 1264
+  },
+  "count": 57,
+  "timestamp": 1773770372.3532057,
+  "screenshot": true
+}

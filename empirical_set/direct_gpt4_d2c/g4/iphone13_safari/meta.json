@@ -1,0 +1,12 @@
+{
+  "url": "http://bs-local.com:8000/direct_gpt4_d2c_hard/g4.html",
+  "title": "Webpage Prototype",
+  "viewport": {
+    "width": 390,
+    "height": 663,
+    "devicePixelRatio": 3
+  },
+  "count": 57,
+  "timestamp": 1773765720.508498,
+  "screenshot": true
+}
